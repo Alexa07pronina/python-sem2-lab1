@@ -1,0 +1,5 @@
+{"id": "1111", "payload": {"name": "Bob", "age": 18}}
+
+{"id": "2222", "payload": {"role": "user"}}
+{"id": "3333", "payload": {"role": "admin"}}
+{"id": "4444", "payload": {"animal": "cat", "sound": "meow"}}
