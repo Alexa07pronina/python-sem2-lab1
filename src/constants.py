@@ -1,4 +1,6 @@
 from typing import Any
+
+"""Примеры payload для генерации"""
 payloads_example:list[dict[str, Any]]=[
     {"role":"admin","password": 123},
     {"role":"user"},

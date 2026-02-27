@@ -11,4 +11,4 @@ def test_task_protocol():
     assert isinstance(FakeApiSource("http://python-test.com"),TaskSource)
     assert isinstance(GeneratorSource(2),TaskSource)
     assert isinstance(FileSource("test.txt"),TaskSource)
-    assert not isinstance(FakeSource,TaskSource)
+    assert not isinstance(FakeSource(),TaskSource)

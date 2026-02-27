@@ -7,9 +7,9 @@ from pathlib import Path
 def main() -> None:
     """Точка входа"""
     project_root = Path(__file__).parent.parent
-    file_path = f"{project_root}\\file_source.txt"
+    file_path = project_root/"file_source.txt"
     list_tasks1 = fetch_tasks(FileSource(file_path))
-    list_tasks2 = fetch_tasks(GeneratorSource(2))
+    list_tasks2 = fetch_tasks(GeneratorSource(2,seed=1))
     list_tasks3 = fetch_tasks(FakeApiSource("http://example.com"))
     print(f"{list_tasks1}\n{list_tasks2}\n{list_tasks3}")
 
